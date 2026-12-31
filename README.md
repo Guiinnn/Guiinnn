@@ -35,7 +35,7 @@ Estudante de **Sistemas de Informação** **sistemas embarcados, robótica, segu
 
 | Projeto | Descrição | Stack |
 |:--|:--|:--|
-| **[Sumo-RC-PS4](https://github.com/SEU_USUARIO/Sumo-Rc-PS4)** | Robô sumô RC controlado por controle de PS4 | `ESP32` `C++` |
+| **[Projeto Ron](https://github.com/Guiinnn/Projeto-Ron)** | Robô assistente com IA | `ESP32` `C++` |
 
 ---
 
